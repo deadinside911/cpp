@@ -1,0 +1,8 @@
+CXX = g++
+CXXFLAGS = -std=c++23 -O2 -Wall -Wextra -ggdb
+
+main: main.cpp
+	$(CXX) $(CXXFLAGS) main.cpp -o $@
+
+clean:
+	rm -f main
